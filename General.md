@@ -13,14 +13,20 @@ VT Security
     ALERTAS !!
     REPORTES !!
 
-- Armando el servidor TCP en go-some-trash
+- Armando el servidor TCP en go-some-trash - claudio notas
 
 
 https://www.youtube.com/watch?v=jXYwtkFTWC4 4h - curso basico -> avanzado
-https://www.youtube.com/watch?v=rctz_w5SB3A&t=51s
+https://www.youtube.com/watch?v=rctz_w5SB3A&t 1.5 h
 https://www.youtube.com/watch?v=ETpYsZcTFVM El cortico
 RINKU
-
+8 Dominios de la ciberseguridad:
+    - seguridad y gestion de riesgos
+    - seguridad de los activos
+    - arquitectura y design de seguridad
+    - seguridad de las cominicaciones y de redes
+    - gestion de indentidades y accesos
+    - 
 
 
 https://www.youtube.com/watch?v=NoV_pP0Bx_Q&t=3748s
