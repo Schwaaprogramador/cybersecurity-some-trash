@@ -1,0 +1,3 @@
+Por qué funciona: Gmail es una SPA con hash routing. Lo que va después del # no se envía al servidor en la petición HTTP; lo lee el JavaScript de la página y decide qué vista mostrar.
+
+Para tu ruta de purple team, las reglas maliciosas de reenvío y filtrado están en MITRE ATT&CK como T1114.003 (Email Forwarding Rule) y T1564.008 (Email Hiding Rules). Serían buenas primeras detecciones para tu SOC en Go.
